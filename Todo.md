@@ -1,0 +1,19 @@
+bugs
+- ~~stop deploying latest (use the sha)~~
+- ~~figure out the 503s~~
+
+todo
+- add to the readme
+- ~~eslint~~
+- ~~react~~
+- `--inspect`
+- auth
+- ~~persistence (postgres)~~
+  - ~~migrations~~
+  - ~~pooling~~
+- ~~websockets~~
+  - far via redis (multines)
+- local dev script
+  - webpack -> non-prod
+- https
+- server side rendering
