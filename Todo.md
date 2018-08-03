@@ -7,7 +7,8 @@ todo
 - ~~eslint~~
 - ~~react~~
 - `--inspect`
-- auth
+- ~~auth~~
+  - ~~websocket auth~~
 - ~~persistence (postgres)~~
   - ~~migrations~~
   - ~~pooling~~
