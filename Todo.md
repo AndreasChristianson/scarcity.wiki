@@ -14,8 +14,8 @@ todo
   - ~~pooling~~
 - ~~websockets~~
   - far via redis (multines)
-- local dev script
-  - webpack -> non-prod
+- ~~local dev script~~
+  - ~~webpack -> non-prod~~
 - https
 - server side rendering
-- postgres health check
+- use winston + gke for logging
