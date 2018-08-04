@@ -18,3 +18,4 @@ todo
   - webpack -> non-prod
 - https
 - server side rendering
+- postgres health check
