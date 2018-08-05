@@ -17,6 +17,7 @@ todo
   - far via redis (multines)
 - ~~local dev script~~
   - ~~webpack -> non-prod~~
+  - heavy vs light local dev
 - https
 - server side rendering
 - ~~use winston for logging~~
