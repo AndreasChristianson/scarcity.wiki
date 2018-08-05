@@ -12,10 +12,11 @@ todo
 - ~~persistence (postgres)~~
   - ~~migrations~~
   - ~~pooling~~
+  - health check
 - ~~websockets~~
   - far via redis (multines)
 - ~~local dev script~~
   - ~~webpack -> non-prod~~
 - https
 - server side rendering
-- use winston + gke for logging
+- ~~use winston for logging~~
