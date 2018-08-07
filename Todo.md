@@ -7,6 +7,7 @@ todo
 - ~~eslint~~
 - ~~react~~
 - `--inspect`
+  - de-babel ?
 - ~~auth~~
   - ~~websocket auth~~
 - ~~persistence (postgres)~~
