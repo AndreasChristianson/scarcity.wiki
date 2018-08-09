@@ -2,12 +2,12 @@ bugs
 - ~~stop deploying latest (use the sha)~~
 - ~~figure out the 503s~~
 
-todo
-- add to the readme
+## bootstrapping:
+- ~~add to the readme~~
 - ~~eslint~~
 - ~~react~~
-- `--inspect`
-  - de-babel ?
+- ~~`--inspect`~~
+  - ~~de-babel ?~~
 - ~~auth~~
   - ~~websocket auth~~
 - ~~persistence (postgres)~~
@@ -15,7 +15,7 @@ todo
   - ~~pooling~~
   - health check
 - ~~websockets~~
-  - far via redis (multines)
+  - ~~far via redis (multines)~~
 - ~~local dev script~~
   - ~~webpack -> non-prod~~
   - ~~heavy vs light local dev~~
@@ -23,5 +23,12 @@ todo
 - server side rendering
 - ~~use winston for logging~~
   - break up logging plugin into its own package
+
+Layout## 
 - css
   - consider sass/less
+- Layout
+- react router
+- login/logout
+- list page
+- detail page
